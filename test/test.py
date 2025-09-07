@@ -35,11 +35,10 @@ async def test_project(dut):
             for b in range(0,256):
                 dut.ui_in.value = a
                 dut.uio_in.value = b
-
                 # Wait for for a clock cycle to read the output val
                 # Note, the logic is all combinatorial, so this might
                 # need to be a longer or shorter clock period 
-                await ClockCycles(dut.clk, 11)
+                await ClockCycles(dut.clk, 12)
 
                 # The following assersion is just an example of how to check the output values.
                 # Change it to match the actual expected output of your module:
