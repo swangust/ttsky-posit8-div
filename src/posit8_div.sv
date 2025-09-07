@@ -71,11 +71,11 @@ PIPE #(.W(8), .L(DIV_STAGES)) pipe_B (.CLK(CLK), .RSTN(RSTN), .A(B), .B(b_piped)
 
 always_comb begin
     if          ((a_piped == 8'b1000_0000) || (b_piped == 8'b0000_0000) || (b_piped == 8'b1000_0000)) begin
-        SUM          = 8'b1000_0000;
+        QUOT               = 8'b1000_0000;
     end else if ((a_piped == 8'b0000_0000) ) begin
-        SUM          = 8'b0000_0000;
+        QUOT               = 8'b0000_0000;
     end else begin
-        SUM          = posit_pre_fix; 
+        QUOT               = posit_pre_fix; 
     end
 end
 
