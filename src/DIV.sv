@@ -56,7 +56,7 @@ module DIV_STAGE #
 wire [W-1:0] sub_val;
 wire a_ge_b;
 
-SUB #(.WIDTH(W), .TPYE("RCA")) sub_acc (.A(A_I), .B(B_I), .SUM(sub_val));
+SUB #(.WIDTH(W), .TYPE("RCA")) sub_acc (.A(A_I), .B(B_I), .SUM(sub_val));
 
 assign a_ge_b = A_I >= B_I;
 
