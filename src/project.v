@@ -20,7 +20,7 @@ module tt_um_swangust3 (
   assign uio_out = 8'b0000_0000;
   assign uio_oe  = 8'b0000_0000;
 
-  posit8_div p8div(.CLK(clk), .RSTN(rst_n) .A(ui_in), .B(uio_in), .PROD(uo_out));
+  posit8_div p8div(.CLK(clk), .RSTN(rst_n) .A(ui_in), .B(uio_in), .QUOT(uo_out));
   // List all unused inputs to prevent warnings
   wire _unused = &{ena, 1'b0};
 
