@@ -43,11 +43,11 @@ module DIV_STAGE #
     input CLK,
     input RSTN,
 
-    input [W-1:0] A_I,  // Asynchronous reset active low
-    input [W-1:0] B_I,  // Asynchronous reset active low
-    input [S-1:0] Q_I,  // quotient bits
+    input wire [W-1:0] A_I,  // Asynchronous reset active low
+    input wire [W-1:0] B_I,  // Asynchronous reset active low
+    input wire [S-1:0] Q_I,  // quotient bits
 
-    input  reg [W-R-1:0] B_O,  // Asynchronous reset active low
+    output reg [W-R-1:0] B_O,  // Asynchronous reset active low
     output reg [    S:0] Q_O,       // quotient bits
     output reg [W-1-R:0] A_O  // Asynchronous reset active low
     
